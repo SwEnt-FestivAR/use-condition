@@ -58,7 +58,7 @@ export function createHeader({ container, routes, theme, onToggleTheme }) {
       h(
         'a',
         { class: 'header__brand', href: buildHash(routes[0].id), 'aria-label': 'FestivAR help home' },
-        h('img', { src: 'assets/img/logo.svg', alt: '', width: 28, height: 28 }),
+        h('img', { src: 'assets/img/logo.svg', alt: '', width: 38, height: 38 }),
         h('span', {}, 'Festiv', h('span', { class: 'header__brand-accent' }, 'AR')),
       ),
       h('nav', { class: 'header__nav', 'aria-label': 'Main' }, h('ul', { class: 'header__tabs' }, tabs)),

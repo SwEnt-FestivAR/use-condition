@@ -34,9 +34,11 @@
   font-weight: 700;
 }
 
+/* The logo artwork has padding inside its 40 x 40 box, hence the larger size. */
 .header__brand img {
-  width: 28px;
-  height: 28px;
+  width: 38px;
+  height: 38px;
+  margin: 0 -4px 0 -6px;
 }
 
 .header__brand-accent {
