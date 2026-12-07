@@ -1,0 +1,21 @@
+{
+  "name": "festivar-help-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static help site for the FestivAR app: terms of use, roles guide and tutorial. Deployed to GitHub Pages.",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^3.2.4",
+    "jsdom": "^26.1.0",
+    "vitest": "^3.2.4"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
