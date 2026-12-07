@@ -2,6 +2,14 @@
 
 The public help site of [FestivAR](https://github.com/SwEnt-FestivAR/FestivAR), the Android app to prepare and run an event with a team of volunteers.
 
+<p align="center">
+  <a href="https://swent-festivar.github.io/use-condition/" title="Open the FestivAR Help Center">
+    <img src="https://capsule-render.vercel.app/api?type=rect&color=D9FF3D&height=110&text=FestivAR%20Help%20Center&fontSize=38&fontColor=17180F&fontAlignY=42&desc=Terms%20of%20Use%20%E2%80%A2%20Roles%20%E2%80%A2%20Tutorial%20%E2%80%A2%20Click%20to%20open%20%E2%86%92&descSize=15&descAlignY=72&animation=fadeIn" alt="FestivAR Help Center: click to open the site" width="100%"/>
+  </a>
+</p>
+
+<p align="center"><a href="https://swent-festivar.github.io/use-condition/"><b>swent-festivar.github.io/use-condition</b></a></p>
+
 It has three tabs, reachable from the lime header:
 
 | Tab | Address | What it holds |
