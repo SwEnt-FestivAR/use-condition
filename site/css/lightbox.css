@@ -1,0 +1,44 @@
+/* Lightbox: shows a screenshot full size in a modal <dialog>. */
+
+.lightbox {
+  max-width: min(92vw, 480px);
+  max-height: 94vh;
+  padding: 0;
+  border: none;
+  border-radius: var(--radius-l);
+  background: transparent;
+  overflow: visible;
+}
+
+.lightbox::backdrop {
+  background: rgb(18 20 16 / 80%);
+}
+
+.lightbox__img {
+  max-height: 88vh;
+  width: auto;
+  margin: 0 auto;
+  border-radius: 24px;
+}
+
+.lightbox__caption {
+  margin-top: var(--space-2);
+  color: #f2f4ec;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.lightbox__close {
+  position: absolute;
+  top: -12px;
+  right: -12px;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: var(--color-brand);
+  color: var(--color-on-brand);
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+}

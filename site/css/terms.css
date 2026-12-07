@@ -1,0 +1,72 @@
+/* Terms of Use tab: long legal text, tuned for comfortable reading. */
+
+.terms-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-5);
+}
+
+.terms-section {
+  padding-top: var(--space-5);
+  margin-top: var(--space-5);
+  border-top: 1px solid var(--color-outline-soft);
+}
+
+.terms-section:first-of-type {
+  border-top: none;
+  margin-top: 0;
+}
+
+.terms-section__number {
+  display: inline-block;
+  min-width: 2.2em;
+  color: var(--color-brand-strong);
+}
+
+[data-theme='dark'] .terms-section__number {
+  color: var(--color-brand);
+}
+
+.terms-section h3 {
+  margin-top: var(--space-5);
+  font-size: 1.05rem;
+}
+
+.terms-section p,
+.terms-section li {
+  color: var(--color-text);
+}
+
+.terms-section ul,
+.terms-section ol {
+  padding-left: var(--space-5);
+  margin: 0 0 var(--space-4);
+}
+
+.terms-section li {
+  margin-bottom: var(--space-2);
+}
+
+.terms-section li strong {
+  font-weight: 700;
+}
+
+.terms-actions {
+  display: flex;
+  gap: var(--space-3);
+  margin-top: var(--space-7);
+}
+
+@media print {
+  .site-header,
+  .site-footer,
+  .toc,
+  .terms-actions {
+    display: none !important;
+  }
+
+  .doc-layout {
+    display: block;
+  }
+}

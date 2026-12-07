@@ -1,0 +1,145 @@
+/*
+ * Roles tab: a ladder of role cards, then the full permission table.
+ */
+
+.roles-ladder {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: var(--space-4);
+  margin-bottom: var(--space-7);
+}
+
+.role-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.role-card__head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+/* Level badge: one more bar per level, like a signal meter. */
+.role-card__level {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 22px;
+}
+
+.role-card__bar {
+  width: 5px;
+  border-radius: 2px;
+  background: var(--color-outline);
+}
+
+.role-card__bar.is-on {
+  background: var(--color-brand-strong);
+}
+
+[data-theme='dark'] .role-card__bar.is-on {
+  background: var(--color-brand);
+}
+
+.role-card__name {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.role-card__app-label {
+  margin-left: auto;
+}
+
+.role-card__summary {
+  margin: 0;
+  color: var(--color-text-muted);
+}
+
+.role-card__subtitle {
+  margin: var(--space-2) 0 0;
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-subtle);
+}
+
+.role-card__list {
+  margin: 0;
+  padding-left: var(--space-5);
+}
+
+.role-card__list li {
+  margin-bottom: var(--space-1);
+}
+
+.role-card__inherits {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+
+/* Permission matrix */
+.matrix-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--color-outline-soft);
+  border-radius: var(--radius-m);
+  background: var(--color-surface);
+}
+
+.matrix {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+}
+
+.matrix th,
+.matrix td {
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--color-outline-soft);
+  text-align: center;
+}
+
+.matrix thead th {
+  position: sticky;
+  top: 0;
+  background: var(--color-surface-container);
+  font-family: var(--font-display);
+  white-space: nowrap;
+}
+
+.matrix th[scope='row'] {
+  text-align: left;
+  font-weight: 500;
+}
+
+.matrix__group th {
+  text-align: left;
+  background: var(--color-surface-low);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-subtle);
+}
+
+.matrix__yes {
+  display: inline-grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--color-brand);
+  color: var(--color-on-brand);
+  font-weight: 700;
+}
+
+.matrix__no {
+  color: var(--color-text-subtle);
+}
+
+.roles-notes {
+  margin-top: var(--space-6);
+  max-width: var(--reading-width);
+}

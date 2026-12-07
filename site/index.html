@@ -1,0 +1,56 @@
+<!doctype html>
+<!--
+  FestivAR help site: single entry page.
+
+  The page is a small single-page app with hash routing (#/terms, #/roles,
+  #/tutorial). This file only holds the shell: the header, the main area and
+  the footer are filled in by js/main.js. Hash routing keeps every link
+  working on GitHub Pages, which has no server-side rewrites.
+-->
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="FestivAR help center: terms of use, what each role can do, and a step-by-step tutorial."
+    />
+    <meta name="theme-color" content="#D9FF3D" />
+    <title>FestivAR Help Center</title>
+    <link rel="icon" type="image/svg+xml" href="assets/img/logo.svg" />
+
+    <!-- Sets the theme before the first paint, so dark mode never flashes white. -->
+    <script src="js/theme-boot.js"></script>
+
+    <!-- The two typefaces of the app: Bricolage Grotesque (titles) and Figtree (text). -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Figtree:wght@400;500;600;700&display=swap"
+    />
+
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/layout-doc.css" />
+    <link rel="stylesheet" href="css/terms.css" />
+    <link rel="stylesheet" href="css/roles.css" />
+    <link rel="stylesheet" href="css/tutorial.css" />
+    <link rel="stylesheet" href="css/lightbox.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#app">Skip to content</a>
+    <header id="app-header" class="site-header"></header>
+    <main id="app" class="site-main" tabindex="-1">
+      <noscript>
+        <p class="noscript">This help center needs JavaScript to display its pages.</p>
+      </noscript>
+    </main>
+    <footer id="app-footer" class="site-footer"></footer>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

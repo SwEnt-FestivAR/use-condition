@@ -1,0 +1,104 @@
+/*
+ * Tutorial tab: chapters made of steps. Each step puts its text next to a
+ * phone-sized screenshot taken from the FestivAR Figma file.
+ */
+
+.chapter {
+  margin-bottom: var(--space-8);
+}
+
+.chapter__head {
+  margin-bottom: var(--space-5);
+}
+
+.chapter__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-3);
+}
+
+.chapter__intro {
+  color: var(--color-text-muted);
+}
+
+.step {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 240px;
+  gap: var(--space-5);
+  align-items: start;
+  padding: var(--space-5) 0;
+  border-top: 1px solid var(--color-outline-soft);
+}
+
+.step__number {
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  margin-bottom: var(--space-3);
+  border-radius: 50%;
+  background: var(--color-brand);
+  color: var(--color-on-brand);
+  font-family: var(--font-display);
+  font-weight: 700;
+}
+
+.step__title {
+  font-size: 1.15rem;
+}
+
+.step__actions {
+  margin: 0 0 var(--space-4);
+  padding-left: var(--space-5);
+}
+
+.step__actions li {
+  margin-bottom: var(--space-2);
+}
+
+/* Phone frame around each screenshot. */
+.screenshot {
+  margin: 0;
+}
+
+.screenshot__button {
+  display: block;
+  width: 100%;
+  padding: 6px;
+  border: none;
+  border-radius: 28px;
+  background: var(--color-on-brand);
+  box-shadow: var(--shadow-card);
+  cursor: zoom-in;
+}
+
+[data-theme='dark'] .screenshot__button {
+  background: #2e3329;
+}
+
+.screenshot__button img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 412 / 915;
+  border-radius: 22px;
+  background: var(--color-surface-container);
+}
+
+.screenshot__caption {
+  margin-top: var(--space-2);
+  font-size: 0.82rem;
+  text-align: center;
+  color: var(--color-text-subtle);
+}
+
+@media (max-width: 720px) {
+  .step {
+    grid-template-columns: 1fr;
+  }
+
+  .screenshot {
+    max-width: 240px;
+    margin: 0 auto;
+  }
+}

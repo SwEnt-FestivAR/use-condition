@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="FestivAR logo">
+  <!-- Burst mark inspired by the FestivAR splash icon: eight tapered rays around a center. -->
+  <g fill="#17180F" transform="translate(32 32)">
+    <path id="ray" d="M-3 -10 L3 -10 L2.2 -27 Q0 -30 -2.2 -27 Z" />
+    <use href="#ray" transform="rotate(45)" />
+    <use href="#ray" transform="rotate(90)" />
+    <use href="#ray" transform="rotate(135)" />
+    <use href="#ray" transform="rotate(180)" />
+    <use href="#ray" transform="rotate(225)" />
+    <use href="#ray" transform="rotate(270)" />
+    <use href="#ray" transform="rotate(315)" />
+  </g>
+</svg>

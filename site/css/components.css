@@ -1,0 +1,120 @@
+/*
+ * Small shared components: page intro, pills, callouts, cards, buttons.
+ * They copy the shapes of the app (rounded cards, pill chips, lime buttons).
+ */
+
+/* Page intro shown at the top of every tab. */
+.page-intro {
+  max-width: var(--reading-width);
+  margin-bottom: var(--space-6);
+}
+
+.page-intro__eyebrow {
+  display: inline-block;
+  margin-bottom: var(--space-3);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-subtle);
+}
+
+.page-intro__lead {
+  font-size: 1.15rem;
+  color: var(--color-text-muted);
+}
+
+/* Pill, like the status chips of the app ("Open", "Urgent", "Yours"). */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: 2px var(--space-3);
+  border-radius: var(--radius-pill);
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: var(--color-primary-container);
+  color: var(--color-on-primary-container);
+  white-space: nowrap;
+}
+
+.pill--outline {
+  background: transparent;
+  color: var(--color-text-muted);
+  border: 1px solid var(--color-outline);
+}
+
+.pill--dark {
+  background: var(--color-text);
+  color: var(--color-bg);
+}
+
+/* Callouts: tip, warning and note boxes. */
+.callout {
+  margin: var(--space-4) 0;
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-m);
+  border-left: 4px solid var(--color-brand-strong);
+  background: var(--color-primary-container);
+  color: var(--color-text);
+}
+
+[data-theme='dark'] .callout {
+  border-left-color: var(--color-brand);
+}
+
+.callout--warning {
+  border-left-color: var(--color-tertiary);
+  background: var(--color-tertiary-container);
+}
+
+.callout__title {
+  display: block;
+  font-weight: 700;
+  margin-bottom: var(--space-1);
+}
+
+.callout p:last-child {
+  margin-bottom: 0;
+}
+
+/* Generic card. */
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-outline-soft);
+  border-radius: var(--radius-l);
+  padding: var(--space-5);
+  box-shadow: var(--shadow-card);
+}
+
+/* Lime button, like the main actions of the app. */
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-5);
+  border: none;
+  border-radius: var(--radius-pill);
+  background: var(--color-brand);
+  color: var(--color-on-brand);
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform var(--transition-fast), filter var(--transition-fast);
+}
+
+.button:hover {
+  filter: brightness(0.95);
+}
+
+.button:active {
+  transform: scale(0.98);
+}
+
+.button--ghost {
+  background: transparent;
+  color: var(--color-text);
+  border: 1px solid var(--color-outline);
+}

@@ -1,0 +1,89 @@
+/*
+ * Design tokens.
+ *
+ * Every color comes from the app's Material 3 theme
+ * (app/src/main/java/com/android/festivar/ui/theme/Color.kt in the FestivAR
+ * repository), so the help site looks like the app in both themes.
+ * Components must use these variables, never raw hex values.
+ */
+
+:root {
+  /* Brand: the lime yellow of the app, the same in light and dark. */
+  --color-brand: #d9ff3d;
+  --color-on-brand: #17180f;
+  --color-brand-strong: #4a6600;
+
+  /* Typography */
+  --font-display: 'Bricolage Grotesque', 'Segoe UI', system-ui, sans-serif;
+  --font-body: 'Figtree', 'Segoe UI', system-ui, sans-serif;
+
+  /* Spacing scale (4 px grid) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  /* Shapes */
+  --radius-s: 8px;
+  --radius-m: 16px;
+  --radius-l: 24px;
+  --radius-pill: 999px;
+
+  /* Layout */
+  --header-height: 64px;
+  --content-width: 1180px;
+  --reading-width: 760px;
+
+  --transition-fast: 150ms ease;
+}
+
+/* Light theme: values of the app's lightScheme. */
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+  --color-bg: #fbfbf7;
+  --color-surface: #ffffff;
+  --color-surface-low: #f7f8f2;
+  --color-surface-container: #f1f3ea;
+  --color-surface-high: #ebeee2;
+  --color-text: #17180f;
+  --color-text-muted: #5b5e4f;
+  --color-text-subtle: #8c9080;
+  --color-outline: #c5c9b8;
+  --color-outline-soft: #e1e4d6;
+  --color-primary-container: #ecffb3;
+  --color-on-primary-container: #4a6600;
+  --color-tertiary: #8a5a00;
+  --color-tertiary-container: #fff1d6;
+  --color-error: #b3261e;
+  --color-error-container: #fde7e5;
+  --color-link: #4a6600;
+  --shadow-card: 0 1px 2px rgb(23 24 15 / 6%), 0 4px 16px rgb(23 24 15 / 6%);
+}
+
+/* Dark theme: values of the app's darkScheme. */
+[data-theme='dark'] {
+  color-scheme: dark;
+  --color-bg: #121410;
+  --color-surface: #1b1e18;
+  --color-surface-low: #171a14;
+  --color-surface-container: #1b1e18;
+  --color-surface-high: #242822;
+  --color-text: #f2f4ec;
+  --color-text-muted: #c2c6b4;
+  --color-text-subtle: #a9ad9c;
+  --color-outline: #434a3c;
+  --color-outline-soft: #2e3329;
+  --color-primary-container: #2a3310;
+  --color-on-primary-container: #d9ff3d;
+  --color-tertiary: #ffb955;
+  --color-tertiary-container: #33280f;
+  --color-error: #ff7a6e;
+  --color-error-container: #3a1a17;
+  --color-link: #d9ff3d;
+  --shadow-card: 0 1px 2px rgb(0 0 0 / 40%), 0 4px 16px rgb(0 0 0 / 30%);
+}
