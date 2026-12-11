@@ -40,7 +40,7 @@ When the Terms change materially:
 - `site/js/content/roles.js`: the six roles, lowest first, with what they can and cannot do, explained for users.
 - `site/js/content/permissions.js`: one entry per permission of the app, with the lowest role that has it (`minRole`). The permission table is built from it.
 
-Both mirror `model/event/role/Role.kt` and `Permission.kt` in the app repository. When the app changes a role, update these files; `tests/pages/roles.test.js` checks the role order and the key rules.
+Both mirror `model/event/role/Role.kt` and `Permission.kt` in the app repository. When the app changes a role, update these files; `tests/pages/roles.test.js` checks the role order, the key rules, and that the permission list matches the `Permission` enum of the app exactly (update its `APP_PERMISSIONS` list too).
 
 ## Tutorial
 

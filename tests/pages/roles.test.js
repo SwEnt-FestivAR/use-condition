@@ -15,6 +15,17 @@ import { renderPermissionMatrix, renderRoleCard, rolesPage } from '../../site/js
 /** The role ladder of the app, from model/event/role/Role.kt. */
 const APP_ROLE_ORDER = ['visitor', 'staff', 'team-lead', 'staff-manager', 'admin', 'owner'];
 
+/** Every value of the app's Permission enum, from model/event/role/Permission.kt. */
+const APP_PERMISSIONS = [
+  'CAN_SEE_MEMBERS', 'CAN_SEE_TASK', 'CAN_TAKE_TASK', 'CAN_MARK_TAKEN_TASK_DONE',
+  'CAN_EDIT_OWN_TASK', 'CAN_DELETE_OWN_TASK', 'CAN_EDIT_TASK', 'CAN_DELETE_TASK',
+  'CAN_CREATE_TASK', 'CAN_SEE_ANNOUNCEMENT', 'CAN_EDIT_OWN_ANNOUNCEMENT',
+  'CAN_DELETE_OWN_ANNOUNCEMENT', 'CAN_EDIT_ANNOUNCEMENT', 'CAN_DELETE_ANNOUNCEMENT',
+  'CAN_CREATE_ANNOUNCEMENT', 'CAN_SEE_CHAT', 'CAN_CREATE_CHAT', 'CAN_SEE_AR',
+  'CAN_EDIT_EVENT', 'CAN_DELETE_EVENT', 'CAN_MANAGE_ROLES', 'CAN_KICK_MEMBER',
+  'CAN_TRANSFER_OWNERSHIP',
+];
+
 const permission = (id) => PERMISSIONS.find((p) => p.id === id);
 
 describe('Roles content', () => {
@@ -30,6 +41,10 @@ describe('Roles content', () => {
       expect(role.canDo.length).toBeGreaterThan(0);
       expect(Array.isArray(role.cannotDo)).toBe(true);
     }
+  });
+
+  it('lists exactly the permissions of the app', () => {
+    expect(PERMISSIONS.map((p) => p.id).sort()).toEqual([...APP_PERMISSIONS].sort());
   });
 
   it('defines unique permissions that point to existing roles and groups', () => {
@@ -65,6 +80,11 @@ describe('roles model', () => {
     expect(roleHasPermission('visitor', permission('CAN_SEE_TASK'))).toBe(false);
     expect(roleHasPermission('staff', permission('CAN_TAKE_TASK'))).toBe(true);
     expect(roleHasPermission('staff', permission('CAN_CREATE_TASK'))).toBe(false);
+    expect(roleHasPermission('visitor', permission('CAN_SEE_AR'))).toBe(false);
+    expect(roleHasPermission('staff', permission('CAN_SEE_AR'))).toBe(true);
+    expect(roleHasPermission('team-lead', permission('CAN_DELETE_TASK'))).toBe(true);
+    expect(roleHasPermission('team-lead', permission('CAN_DELETE_ANNOUNCEMENT'))).toBe(false);
+    expect(roleHasPermission('staff-manager', permission('CAN_DELETE_ANNOUNCEMENT'))).toBe(true);
     expect(roleHasPermission('team-lead', permission('CAN_CREATE_ANNOUNCEMENT'))).toBe(true);
     expect(roleHasPermission('team-lead', permission('CAN_MANAGE_ROLES'))).toBe(false);
     expect(roleHasPermission('staff-manager', permission('CAN_EDIT_EVENT'))).toBe(true);

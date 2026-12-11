@@ -13,7 +13,7 @@ export const ROLES = Object.freeze([
     summary: 'Follows the event from the outside: reads the news, nothing more.',
     who: 'Everyone who joins with the six-character code starts here. Good for guests, artists or partners who only need the news.',
     canDo: ['See the event details: dates, venue and description', 'Read every announcement, including urgent ones'],
-    cannotDo: ['See the tasks, the members or the chats'],
+    cannotDo: ['See the tasks, the members or the chats, or open the AR view'],
   },
   {
     id: 'staff',
@@ -25,6 +25,7 @@ export const ROLES = Object.freeze([
       'Give a task back if they cannot do it anymore',
       'Mark the tasks they took as done',
       'See who else is in the event, and talk in the chats',
+      'Open the AR view of the event',
       'Listen to the voice notes attached to tasks',
     ],
     cannotDo: ['Create tasks or announcements'],
@@ -36,7 +37,7 @@ export const ROLES = Object.freeze([
     who: 'The person in charge of the bar, of the stage, or of the 11 AM workshop.',
     canDo: [
       'Create tasks, with a time, a place, a priority and the number of people needed',
-      'Edit, delete and assign any task of the event',
+      'Edit or delete any task of the event',
       'Record a voice note to explain a task',
       'Publish announcements, and edit or delete their own',
     ],
@@ -77,7 +78,11 @@ export const ROLES = Object.freeze([
 export const ROLE_NOTES = Object.freeze([
   {
     type: 'p',
-    text: '**Only downwards.** You can change the role of, assign a task to, or remove only a member whose role is strictly below yours, and you can never give someone a role equal to or above your own. An Admin can promote a Staff to Team lead, but not to Admin.',
+    text: '**Only downwards.** You can change the role of, or remove, only a member whose role is strictly below yours, and you can never give someone a role equal to or above your own. An Admin can promote a Staff to Staff manager, but not to Admin. Nobody can change their own role.',
+  },
+  {
+    type: 'p',
+    text: '**Losing tasks.** A member who is made Visitor, or removed from the event, is taken off every task they took. A removed member can join again with the code, as a Visitor.',
   },
   {
     type: 'p',

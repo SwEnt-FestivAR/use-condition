@@ -12,7 +12,7 @@ export const SITE = Object.freeze({
   contactUrl: 'https://github.com/SwEnt-FestivAR/FestivAR/issues',
   repositoryUrl: 'https://github.com/SwEnt-FestivAR/FestivAR',
   /** Date shown as "Last updated" on the Terms of Use, ISO format. */
-  termsLastUpdated: '2026-12-07',
+  termsLastUpdated: '2026-12-11',
   /** Version of the Terms, increase it with every material change. */
   termsVersion: '1.0',
   minimumAge: 16,

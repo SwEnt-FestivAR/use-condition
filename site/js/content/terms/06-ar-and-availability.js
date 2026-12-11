@@ -6,7 +6,7 @@ export default [
     id: 'ar-and-safety',
     title: 'Augmented reality and physical safety',
     blocks: [
-      { type: 'p', text: 'The AR features show digital content over the image of your camera. While using them, your attention is on your screen and not on your surroundings.' },
+      { type: 'p', text: 'The AR features show digital content over the image of your camera. While using them, your attention is on your screen and not on your surroundings. The AR view of an Event is open to its Members from the Staff Role upwards.' },
       {
         type: 'list',
         items: [

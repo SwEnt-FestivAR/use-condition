@@ -17,13 +17,13 @@ export default [
     title: 'Roles and permissions',
     blocks: [
       { type: 'p', text: 'Every Member of an Event holds one Role. Roles are ordered: Visitor, Staff, Team lead, Staff manager, Admin and Owner. Each Role has all the rights of the Roles below it, plus its own. The [roles guide](#/roles) describes what each Role can do and is part of these Terms.' },
-      { type: 'p', text: 'A Member can only change the Role of, assign a Task to, or remove another Member whose Role is strictly below their own. Nobody can give a Role equal to or higher than their own.' },
+      { type: 'p', text: 'A Member can only change the Role of, or remove, another Member whose Role is strictly below their own. Nobody can give a Role equal to or higher than their own, nor change their own Role.' },
       {
         type: 'list',
         items: [
           '**Give Roles with care.** A Role gives access to information about the Event and its Members. Only give higher Roles to people you trust with that information.',
           '**Use your rights for the Event only.** Rights given by a Role may only be used to prepare and run the Event, never to harass, exclude unfairly or collect data about other Members.',
-          '**Your Role can change.** The Owner and the Members above you may change your Role or remove you from the Event at any time.',
+          '**Your Role can change.** The Owner and the Members above you may change your Role or remove you from the Event at any time. If your new Role is Visitor, or if you are removed, you are taken off the Tasks you took.',
         ],
       },
       { type: 'callout', tone: 'warning', title: 'Note on enforcement', text: 'Roles are currently checked by the app. We are adding the same checks on our servers. Until then, never place in an Event information that would be harmful if read by any of its Members.' },
