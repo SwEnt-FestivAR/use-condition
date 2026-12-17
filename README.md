@@ -1,6 +1,4 @@
 <!-- Co-authored-by: Claude Sonnet 5.5 <noreply@anthropic.com> -->
-# FestivAR Help Center
-
 The public help site of [FestivAR](https://github.com/SwEnt-FestivAR/FestivAR), the Android app to prepare and run an event with a team of volunteers.
 
 <p align="center">
