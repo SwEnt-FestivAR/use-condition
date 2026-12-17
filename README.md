@@ -1,3 +1,4 @@
+<!-- Co-authored-by: Claude Sonnet 5.5 <noreply@anthropic.com> -->
 # FestivAR Help Center
 
 The public help site of [FestivAR](https://github.com/SwEnt-FestivAR/FestivAR), the Android app to prepare and run an event with a team of volunteers.
@@ -85,3 +86,11 @@ The tests enforce a few rules on the whole project:
 ## Before going public
 
 The Terms of Use were written for this site and have not been reviewed by a lawyer. The publisher name, the contact channel, the governing law and the minimum age live in [site/js/content/site.js](site/js/content/site.js). Have them checked before the app is distributed to the public.
+
+---
+
+<p align="center">
+  <a href="https://github.com/SwEnt-FestivAR" title="All the repositories of FestivAR">
+    <img src=".github/assets/organization-banner.svg" alt="All the repositories of FestivAR: open the organization page" width="100%"/>
+  </a>
+</p>
